@@ -1,0 +1,10 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "addin",
+  "id": "6b0f3c1e-9d6a-4a52-8f0b-2f1c0a7d5e11",
+  "author": "YamanakaRobotix",
+  "description": {"": "保存するたびに STEP と .f3d を決めたフォルダーへ書き出す"},
+  "version": "0.1.0",
+  "runOnStartup": true,
+  "supportedOS": "windows|mac"
+}
